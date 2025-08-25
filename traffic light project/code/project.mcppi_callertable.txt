@@ -1,0 +1,17 @@
+main
+	__CC2DW
+		____DoICP
+	countdown
+		displayWest
+			Div_16x16_S
+				Div_16x16_S_L
+		displaySouth
+			Div_16x16_S
+				Div_16x16_S_L
+	displayWest
+		Div_16x16_S
+			Div_16x16_S_L
+	displaySouth
+		Div_16x16_S
+			Div_16x16_S_L
+interrupt
